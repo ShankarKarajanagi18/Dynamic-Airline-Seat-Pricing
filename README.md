@@ -8,6 +8,7 @@ Why This Project Matters:
 Ever wondered how airlines change their ticket prices so often? This project uncovers that mystery by building a real-time system that adjusts prices based on actual demand, competitor strategies, and booking trends. Imagine boosting revenue by up to 18% and selling every last seat efficiently—this is the business magic behind airline pricing!
 
 Key Features:
+
 Demand Forecasting: Predict future bookings with time-series models like LSTM and Prophet to understand passenger trends.
 
 Dynamic Pricing Engine: Use machine learning algorithms (Random Forest, XGBoost) to suggest right prices at the right time.
